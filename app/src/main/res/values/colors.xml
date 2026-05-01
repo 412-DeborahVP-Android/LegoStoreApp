@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lego_red">#FFE3000B</color>
+    <color name="lego_yellow">#FFF5CD2F</color>
+    <color name="lego_blue">#FF0055BF</color>
+    <color name="lego_green">#FF00852B</color>
+    <color name="lego_dark">#FF1B1B1B</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
